@@ -6,6 +6,8 @@
 
 **Integración de REAPER con Claude Code.** Un chat dentro de REAPER que arma tu sesión, ordena archivos, mide y exporta. Hecho en [Estudio Velador](https://kiyo.ar).
 
+[Cómo preparo una sesión desde una carpeta de audios](https://kiyo.ar/sesion-de-mezcla/?utm_source=github&utm_medium=readme&utm_campaign=reaper_claude)
+
 <sub>Beta, en desarrollo: probalo sobre una copia de tus sesiones. Lo vamos mejorando con lo que nos cuentes.</sub>
 
 > **Velador:** «La IA mide, no escucha. El criterio es tuyo. Esto te saca lo aburrido.»

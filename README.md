@@ -9,6 +9,8 @@
 
 Made at / Hecho en [Estudio Velador](https://kiyo.ar), Patagonia, Argentina.
 
+[How I prepare a mix session from a folder of audio files](https://kiyo.ar/en/mixing-session/?utm_source=github&utm_medium=readme&utm_campaign=reaper_claude) · [Cómo preparo una sesión desde una carpeta de audios](https://kiyo.ar/sesion-de-mezcla/?utm_source=github&utm_medium=readme&utm_campaign=reaper_claude)
+
 <sub>Beta: try it on a copy of your sessions · probalo sobre una copia de tus sesiones. We improve it with your feedback · lo mejoramos con lo que nos cuentes.</sub>
 
 > **Velador:** "The AI measures, it doesn't listen. The judgment is yours." · «La IA mide, no escucha. El criterio es tuyo. Esto te saca lo aburrido.»
